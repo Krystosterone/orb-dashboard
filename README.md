@@ -6,7 +6,7 @@ laid out for you and kept up to date, on a phone, a tablet or a wall panel.
 ![Orb on a tablet, quick actions and home status](https://raw.githubusercontent.com/Krystosterone/dashhaus/main/docs/src/assets/skins/tablet-orb-light.webp)
 
 Each card has a round button for its main action. Lights, climate and covers get a slider or stepper beside it, and
-readings show a big figure. Active controls use colour to identify their function. Lights and heating use golden orange. A dashed outline means a device is unavailable.
+readings show a big figure. Every active control shares one colour, and any card can take its own. Active heating is always orange. A dashed outline means a device is unavailable.
 Tap a card's name, or press and hold its button, to open more in a sheet.
 
 On a wall panel, the same house in one column per place:
